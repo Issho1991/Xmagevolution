@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "status": "current",
+  "status": "publication_failed",
   "activatedAt": "2026-10-14T17:51:20Z",
   "checkIntervalHours": 6,
   "upstreamReleaseId": 449008598,
@@ -20,10 +20,10 @@
   "pendingCandidate": null,
   "mode": "github-autonomous",
   "notificationPolicy": "app-only",
-  "lastCheckedAt": "2026-12-22T23:34:06Z",
-  "lastWorkflowRunId": 51198739807,
+  "lastCheckedAt": "2026-12-23T06:34:26Z",
+  "lastWorkflowRunId": 51266995816,
   "lastWorkflowRunAttempt": 1,
-  "workflowUrl": "https://github.com/Issho1991/Xmagevolution/actions/runs/51198739807",
+  "workflowUrl": "https://github.com/Issho1991/Xmagevolution/actions/runs/51266995816",
   "xmageVersion": "1.4.63-V2",
   "lastSuccessfulCheckAt": "2026-12-22T23:34:06Z"
 }
