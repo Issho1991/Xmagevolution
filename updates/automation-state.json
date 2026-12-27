@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "status": "current",
+  "status": "blocked",
   "activatedAt": "2026-10-14T17:51:20Z",
   "checkIntervalHours": 6,
-  "upstreamReleaseId": 449008598,
-  "upstreamTag": "xmage_1.4.63V2",
+  "upstreamReleaseId": 499822331,
+  "upstreamTag": "xmage_1.4.64V1",
   "catalogSerial": 5,
   "labId": "lab-10.0-u449008598-ai6",
   "bootstrap": {
@@ -17,13 +17,13 @@
     "automationTestsPassed": 15,
     "backupActivationServerRollback": true
   },
-  "pendingCandidate": null,
+  "pendingCandidate": "lab-auto-u499822331",
   "mode": "github-autonomous",
   "notificationPolicy": "app-only",
-  "lastCheckedAt": "2026-12-27T13:59:52Z",
-  "lastWorkflowRunId": 52119262748,
+  "lastCheckedAt": "2026-12-27T22:40:37Z",
+  "lastWorkflowRunId": 52182552967,
   "lastWorkflowRunAttempt": 1,
-  "workflowUrl": "https://github.com/Issho1991/Xmagevolution/actions/runs/52119262748",
+  "workflowUrl": "https://github.com/Issho1991/Xmagevolution/actions/runs/52182552967",
   "xmageVersion": "1.4.63-V2",
   "lastSuccessfulCheckAt": "2026-12-27T13:59:52Z"
 }
